@@ -1,5 +1,5 @@
 {
-  "name": "coil-sdg13-gallery",
+  "name": "coil-sdg12-gallery",
   "private": true,
   "scripts": {
     "build": "node scripts/build-site-bundle.cjs",
@@ -13,5 +13,6 @@
   },
   "devDependencies": {
     "playwright": "1.65.1"
-  }
+  },
+  "description": "COIL student project about SDG 12: responsible consumption and production"
 }

@@ -1,23 +1,37 @@
-# coil-sdg13-gallery
+# COIL · SDG 12 – Odgovorna poraba in proizvodnja
 
-Spletna galerija o cilju trajnostnega razvoja **SDG 13 – Podnebni ukrepi** (projekt COIL).
+Spletna predstavitev 12. cilja trajnostnega razvoja Združenih narodov. Projekt je vsebinsko usmerjen v odgovorno rabo naravnih virov, zmanjševanje odpadkov, preprečevanje zavržene hrane, ponovno uporabo, popravila in krožno gospodarstvo.
 
-Objavljena stran: https://markkobal-dot.github.io/coil-sdg13-gallery/
+## Vsebina strani
 
-## Razdelitev dela
+- **Uvod:** kaj pomeni SDG 12 in zakaj je pomemben.
+- **Fotografska galerija:** 12 fotografij iz obstoječega projekta, na novo opisanih v kontekstu rabe virov, energije, prostora in preprečevanja odpadkov. Pri vsaki fotografiji je naveden avtor oziroma vir.
+- **Krožno gospodarstvo:** premisli, ponovno uporabi, popravi in recikliraj.
+- **Kviz:** pet vprašanj s takojšnjo razlago.
+- **Tedenski izziv:** kontrolni seznam, katerega napredek se shrani v brskalniku obiskovalca.
+- **O projektu:** avtorja in namen COIL projekta.
 
-- **Student A:** Topic research, photography (6 photos), Picture editing, intro video
-- **Student B:** Topic research, photography (6 photos), Gallery, intro video.
-- **Together:** interactive quiz and survey, gallery development, testing and publication, 2D climate game.
+## Lokalni zagon
+
+Stran je statična in ne potrebuje strežnika ali nameščanja paketov. Odpri `index.html` v brskalniku ali objavi repozitorij z GitHub Pages.
 
 ## Struktura
 
-- `index.html` – struktura in vsebina
-- `style.css` – oblikovanje
-- `script.js` – galerija s filtri, kviz, anketa
-- `images/dijakA`, `images/dijakB` – fotografije
-- `videos/` – videoposnetki (večje objavita na YouTube kot Unlisted)
+- `index.html` – slovenska vsebina in struktura strani
+- `style.css` – odzivno oblikovanje
+- `gallery-data.js` – podatki in opisi fotografij
+- `script.js` – galerijski filtri, kviz in tedenski izziv
+- `assets/images/` – fotografije in njihove različice
+- `Slike Lovro/`, `Slike Mark/` – izvirne fotografije avtorjev
+- `tests/`, `scripts/`, `.github/` – ohranjena projektna infrastruktura iz izhodiščnega repozitorija
 
-## Viri
+## Viri za vsebino
 
-- Vpišita uporabljene vire (Združeni narodi, ARSO, IPCC ...).
+- Združeni narodi – [Goal 12: Ensure sustainable consumption and production patterns](https://sdgs.un.org/goals/goal12)
+- UNEP – [Food Waste Index](https://www.unep.org/resources/report/food-waste-index-report-2024)
+- Evropska komisija – [Circular economy](https://environment.ec.europa.eu/topics/circular-economy_en)
+- Eurostat – [Circular material use rate](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Circular_economy_-_material_flows)
+
+## Pomembna uredniška opomba
+
+Fotografije iz prvotnega projekta SDG 13 so ohranjene, vendar so njihovi opisi in vloga v galeriji prilagojeni SDG 12. Fotografije prikazujejo povezave z naravnimi viri, energijo, infrastrukturo in ravnanjem z okoljem; same po sebi niso predstavljene kot statistični dokaz o porabi ali odpadkih.
