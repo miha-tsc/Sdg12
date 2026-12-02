@@ -4,7 +4,7 @@ main>section:not(#game) :is(h1,h2,h3,h4,button,input,select),.nav,.view-bar,.sit
 main>section:not(#game) :is(h2,h3,h4){font-weight:600;letter-spacing:-.045em}
 main>section:not(#game) p{letter-spacing:-.012em}
 .nav{background:var(--cream);border-bottom:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}
-.brand-mark{border-radius:var(--radius-panel);box-shadow:inset 0 1px 0 #ffffff20}
+.brand{border-radius:var(--radius-panel);box-shadow:inset 0 1px 0 #ffffff20}
 .brand-wordmark{font-weight:650;letter-spacing:-.025em}
 .brand-light{font-weight:450;letter-spacing:.12em;font-size:10px}
 .nav-edition{font-size:10px;letter-spacing:.1em;color:#69756d}
@@ -170,8 +170,8 @@ main>section:not(#game) :is(.btn,.filter):active,.viewer-controls button:active{
 #team .student+.student{margin-top:24px}
 #team .student-photo{grid-area:portrait;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-panel);margin:0}
 #team .student-photo-full{aspect-ratio:auto}
-#team .student-photo-mark{display:block;position:relative;overflow:hidden}
-#team .student-photo-mark>img{display:block;position:absolute;width:545.454545%;height:auto;max-width:none;left:-159.090909%;top:-163.636364%}
+#team .student-photo{display:block;position:relative;overflow:hidden}
+#team .student-photo>img{display:block;position:absolute;width:545.454545%;height:auto;max-width:none;left:-159.090909%;top:-163.636364%}
 #team .student>h3{grid-area:name;margin:0;align-self:start;font-size:30px}
 #team .student>p{grid-area:bio;margin:0;font-size:16px;line-height:1.75;max-width:40ch}
 #team .student>.video-slot{grid-area:video;align-self:start;width:100%;margin:0;border-radius:var(--radius-panel)}

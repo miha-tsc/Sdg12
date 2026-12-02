@@ -110,7 +110,7 @@ if(root&&M){
     if(dot){
       const [x,y]=M.chartPoint(row,rows.indexOf(row),rows.length);
       dot.setAttribute('cx',x);dot.setAttribute('cy',y);
-      root.querySelector('#arctic-chart-marker').setAttribute('d','M'+x+' 32V226');
+      root.querySelector('#arctic-charter').setAttribute('d','M'+x+' 32V226');
     }
     buttons[4].textContent=live?String(selectedYear):'2026';
     note.textContent='Ice: September '+selectedYear+' · NSIDC. Land: NASA Blue Marble.'+(previous?' Dashed line: September '+first.year+'.':'');
@@ -149,7 +149,7 @@ if(root&&M){
   function makeDataViews(){
     const rows=data.rows,points=rows.map((r,i)=>M.chartPoint(r,i,rows.length).join(','));
     const chart=document.createElementNS('http://www.w3.org/2000/svg','svg');chart.setAttribute('viewBox','0 0 720 270');chart.setAttribute('role','img');chart.setAttribute('aria-label','September monthly sea-ice extent, 1979 to 2026. All 48 measurements, including year-to-year increases. Units: million square kilometres.');
-    chart.innerHTML=`<g fill="none" stroke="#d5dcd4" stroke-width="1"><path d="M48 32H672M48 96.7H672M48 161.3H672M48 226H672"/></g><path id="arctic-chart-marker" fill="none" stroke-width="2" stroke-dasharray="5 5"/><path d="M${points.join('L')}" fill="none" stroke="#52645a" stroke-width="3" stroke-linejoin="round"/><g fill="#52645a" font-family="Arial,sans-serif" font-size="24"><text x="10" y="40">9</text><text x="10" y="234">0</text><text x="48" y="264">1979</text><text x="608" y="264">2026</text></g><circle id="arctic-chart-dot" r="8" stroke="#fff" stroke-width="3"/>`;
+    chart.innerHTML=`<g fill="none" stroke="#d5dcd4" stroke-width="1"><path d="M48 32H672M48 96.7H672M48 161.3H672M48 226H672"/></g><path id="arctic-charter" fill="none" stroke-width="2" stroke-dasharray="5 5"/><path d="M${points.join('L')}" fill="none" stroke="#52645a" stroke-width="3" stroke-linejoin="round"/><g fill="#52645a" font-family="Arial,sans-serif" font-size="24"><text x="10" y="40">9</text><text x="10" y="234">0</text><text x="48" y="264">1979</text><text x="608" y="264">2026</text></g><circle id="arctic-chart-dot" r="8" stroke="#fff" stroke-width="3"/>`;
     root.querySelector('#arctic-chart-image').replaceWith(chart);
     if(mapData){
       const map=makePolarMap('arctic-reader-svg',mapIcePath(mapData.years[String(rows[0].year)]));

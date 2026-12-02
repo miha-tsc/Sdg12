@@ -33,7 +33,7 @@
 #game-sound[aria-pressed=true]{background:#dceacf;border-color:#93ac7d}
 .gc-settings{position:relative;z-index:30}
 .gc-settings>summary{display:grid;place-items:center;min-height:36px;min-width:32px;padding:6px;list-style:none;cursor:pointer;font-size:12px;color:#576c49}
-.gc-settings>summary::-webkit-details-marker{display:none}
+.gc-settings>summary::-webkit-detailser{display:none}
 .gc-settings[open]>summary{background:#e0ead3}
 .gc-settings>div{position:absolute;right:0;top:calc(100% + 9px);width:245px;padding:15px;border:1px solid #c2d0b6;border-radius:4px;background:#f9f9ef;box-shadow:0 12px 35px #294c3228}
 .gc-settings label{display:block;font-size:10px;color:#68785e}

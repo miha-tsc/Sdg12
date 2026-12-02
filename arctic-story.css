@@ -82,7 +82,7 @@
 .arctic-chart{position:relative;margin-top:12px}
 .arctic-chart>img,.arctic-chart>svg{display:block;width:100%;height:auto}
 .arctic-chart>span{display:none}
-#arctic-chart-marker{stroke:var(--ice-accent);opacity:.55}
+#arctic-charter{stroke:var(--ice-accent);opacity:.55}
 #arctic-chart-dot{fill:var(--ice-accent)}
 #climate-story #arctic-year-change{font-size:14px;line-height:1.5;margin:12px 0;min-height:3em}
 #climate-story .arctic-data-credit{font-size:13px;line-height:1.6;margin:0;color:var(--color-muted)}

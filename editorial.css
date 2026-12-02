@@ -59,7 +59,7 @@ a, button {
   font-size: 14px;
   letter-spacing: -.025em;
 }
-.brand-mark {
+.brand {
   width: 36px;
   height: 40px;
   margin-right: 8px;
@@ -640,7 +640,7 @@ a, button {
   font-weight: 600;
   list-style: none;
 }
-.field-notes summary::-webkit-details-marker {
+.field-notes summary::-webkit-detailser {
   display: none;
 }
 .field-notes summary span {
@@ -1176,7 +1176,7 @@ footer p {
     font-size: 13px;
     margin-left: 0;
   }
-  .brand-mark {
+  .brand {
     width: 30px;
     height: 34px;
     font-size: 16px;
@@ -1471,7 +1471,7 @@ main:focus {
   font-size: 13px;
   letter-spacing: .15em;
 }
-.brand-mark {
+.brand {
   height: 42px;
   width: 37px;
   font-size: 20px;
@@ -2311,7 +2311,7 @@ body[data-view="team"] .journey-section {
   .brand .brand-light {
     font-size: 13px;
   }
-  .brand-mark {
+  .brand {
     width: 30px;
     height: 35px;
     font-size: 17px;
@@ -3264,7 +3264,7 @@ body[data-view="team"] .journey-section {
   font-size: 13px;
   color: var(--ink);
 }
-.local-evidence summary::-webkit-details-marker {
+.local-evidence summary::-webkit-detailser {
   display: none;
 }
 .local-evidence summary > span {
@@ -3445,7 +3445,7 @@ body[data-view="team"] .journey-section {
   font-size: 18px;
  
 }
-.city-comparison-table summary::-webkit-details-marker {
+.city-comparison-table summary::-webkit-detailser {
   display: none;
  
 }

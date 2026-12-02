@@ -13,7 +13,7 @@
 .evidence-detail{border-block-start:1px solid #c5d0c0;scroll-margin-top:100px}
 .evidence-detail:last-of-type{border-block-end:1px solid #c5d0c0}
 .evidence-detail>summary{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 20px;padding:23px 42px 23px 0;list-style:none;cursor:pointer;color:#183b2e}
-.evidence-detail>summary::-webkit-details-marker{display:none}
+.evidence-detail>summary::-webkit-detailser{display:none}
 .evidence-detail>summary>span{font-size:10px;letter-spacing:.1em;font-weight:600;color:#6c7c6e}
 .evidence-detail>summary>strong{grid-column:1;grid-row:2;font-size:clamp(20px,2.4vw,28px);line-height:1.3;font-weight:500;letter-spacing:-.035em}
 .evidence-detail>summary>small{grid-column:2;grid-row:1/3;font-size:12px;color:#748473}

@@ -22,7 +22,7 @@ Stran je statična in ne potrebuje strežnika ali nameščanja paketov. Odpri `i
 - `gallery-data.js` – podatki in opisi fotografij
 - `script.js` – galerijski filtri, kviz in tedenski izziv
 - `assets/images/` – fotografije in njihove različice
-- `Slike Lovro/`, `Slike Mark/` – izvirne fotografije avtorjev
+- `Fotografije projekta/` – fotografsko gradivo projekta
 - `tests/`, `scripts/`, `.github/` – ohranjena projektna infrastruktura iz izhodiščnega repozitorija
 
 ## Viri za vsebino
@@ -35,3 +35,8 @@ Stran je statična in ne potrebuje strežnika ali nameščanja paketov. Odpri `i
 ## Pomembna uredniška opomba
 
 Fotografije iz prvotnega projekta SDG 13 so ohranjene, vendar so njihovi opisi in vloga v galeriji prilagojeni SDG 12. Fotografije prikazujejo povezave z naravnimi viri, energijo, infrastrukturo in ravnanjem z okoljem; same po sebi niso predstavljene kot statistični dokaz o porabi ali odpadkih.
+
+
+## Avtor
+
+Miha Kenda.
