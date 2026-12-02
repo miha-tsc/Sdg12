@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title">
+  <title id="title">Heat-trapping surfaces — concept illustration</title>
+  <rect width="900" height="650" fill="#e6cbbb"/>
+  <path d="M35 35h830v580H35Z" fill="none" stroke="#955238" stroke-opacity=".18"/>
+  <text x="60" y="81" fill="#955238" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">VISUAL STUDY</text>
+  <text x="840" y="81" fill="#955238" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">02 / SDG 13</text>
+  
+      <circle cx="660" cy="160" r="80" fill="#c37146"/>
+      <circle cx="660" cy="160" r="105" fill="none" stroke="#c37146" stroke-opacity=".35" stroke-width="2"/>
+      <path d="M0 500L310 285h285l305 215v150H0Z" fill="#9b8b73"/>
+      <path d="M310 285h285L510 650H390Z" fill="#655f51"/>
+      <path d="M451 315v35m0 35v45m0 45v58m0 40v75" stroke="#f2dfb9" stroke-width="5"/>
+      <path d="M0 500l310-215M900 500 595 285" stroke="#e7d9bc" stroke-width="6"/>
+      <path d="M210 256q-18-20 0-43t0-43m110 60q-18-20 0-43t0-43m110 60q-18-20 0-43t0-43" fill="none" stroke="#a65c3a" stroke-width="5" stroke-linecap="round"/>
+      <path d="M150 420l120-75m335 0 120 75" stroke="#e7d9bc" stroke-width="3"/>
+    
+  <text x="60" y="588" fill="#955238" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">CLIMATE ACTION / A LOCAL PERSPECTIVE</text>
+</svg>

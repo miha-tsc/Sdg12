@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title">
+  <title id="title">Protecting forests — concept illustration</title>
+  <rect width="900" height="650" fill="#c9d5bd"/>
+  <path d="M35 35h830v580H35Z" fill="none" stroke="#355b42" stroke-opacity=".18"/>
+  <text x="60" y="81" fill="#355b42" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">VISUAL STUDY</text>
+  <text x="840" y="81" fill="#355b42" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">04 / SDG 13</text>
+  
+      <circle cx="650" cy="170" r="70" fill="#e6dda6"/>
+      <path d="M0 475q225-95 450-10t450-10v195H0Z" fill="#a3b68d"/>
+      <g stroke="#765d40" stroke-width="9"><path d="M250 280v232m210-272v290m200-260v236"/></g>
+      <path d="m250 170-95 160h47l-70 115h236l-70-115h47Z" fill="#6e8f65"/>
+      <path d="m460 115-112 191h54l-79 136h274l-79-136h54Z" fill="#355b42"/>
+      <path d="m660 185-83 143h40l-60 102h208l-60-102h40Z" fill="#7e9c6b"/>
+      <path d="M123 540q330-75 625-4" fill="none" stroke="#5f7e51" stroke-width="3"/>
+    
+  <text x="60" y="588" fill="#355b42" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">CLIMATE ACTION / A LOCAL PERSPECTIVE</text>
+</svg>
