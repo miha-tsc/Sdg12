@@ -4,93 +4,123 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="COIL projekt o 12. cilju trajnostnega razvoja: odgovorna poraba in proizvodnja.">
-  <meta name="theme-color" content="#f4f3ec">
-  <meta property="og:title" content="COIL · SDG 12 – Odgovorna poraba in proizvodnja">
-  <meta property="og:description" content="Razišči življenjski cikel izdelkov, fotografije, kviz in vsakodnevne trajnostne izbire.">
-  <title>SDG 12 · Odgovorna poraba in proizvodnja | COIL</title>
+  <meta name="theme-color" content="#302719">
+  <meta property="og:title" content="COIL · SDG 12">
+  <meta property="og:description" content="COIL projekt o 12. cilju trajnostnega razvoja.">
+  <title>SDG 12 · COIL</title>
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script defer src="translations/sl.js"></script>
+  <script defer src="translations/en.js"></script>
+  <script defer src="translations/fr.js"></script>
+  <script defer src="translations/it.js"></script>
+  <script defer src="translations/de.js"></script>
+  <script defer src="translations/es.js"></script>
+  <script defer src="translations/ru.js"></script>
+  <script defer src="i18n.js"></script>
   <script defer src="gallery-data.js"></script>
   <script defer src="script.js"></script>
+<script defer src="game.js"></script>
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="#home"><span class="brand-number">12</span><span>COIL <small>ODGOVORNA PORABA IN PROIZVODNJA</small></span></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Meni ☰</button>
-  <nav id="main-nav">
-    <a href="#tema">Zakaj je pomembno?</a><a href="#galerija">Galerija</a><a href="#krožno">Krožno gospodarstvo</a><a href="#kviz">Kviz</a><a href="#akcija">Ukrepaj</a><a href="#ekipa">O projektu</a>
+  <a class="brand" href="#home"><span class="brand-number">12</span><span class="brand-text">COIL <small data-i18n="brand.tag">ODGOVORNA PORABA IN PROIZVODNJA</small></span></a>
+  <nav id="main-nav" aria-label="Glavna navigacija">
+    <a href="#tema" data-i18n="nav.theme">Zakaj je pomembno?</a><a href="#galerija" data-i18n="nav.gallery">Galerija</a><a href="#krožno" data-i18n="nav.circular">Krožno gospodarstvo</a><a href="#igra" data-i18n="nav.game">Igrica</a><a href="delavnica.html" data-i18n="nav.workshop">Delavnica</a><a href="#akcija" data-i18n="nav.action">Ukrepaj</a><a href="#ekipa" data-i18n="nav.team">O projektu</a>
   </nav>
+  <div class="header-tools">
+    <div id="lang-switcher" class="lang-switcher"></div>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav"><span data-i18n="menu">Meni</span> <span aria-hidden="true">☰</span></button>
+  </div>
 </header>
 <main id="home">
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">CILJ TRAJNOSTNEGA RAZVOJA · 12</p>
-      <h1>Manj odpadkov.<br><em>Več vrednosti.</em></h1>
-      <p class="lead">Vsak izdelek ima svojo zgodbo – od surovin in izdelave do uporabe in konca življenjske dobe. Naše vsakodnevne odločitve lahko pomagajo, da vire uporabljamo premišljeno.</p>
-      <a class="button" href="#tema">Razišči cilj 12 <span>↓</span></a>
+      <p class="eyebrow" data-i18n="hero.eyebrow">CILJ TRAJNOSTNEGA RAZVOJA · 12</p>
+      <h1><span data-i18n="hero.t1">Manj odpadkov.</span><br><em data-i18n="hero.t2">Več vrednosti.</em></h1>
+      <p class="lead" data-i18n="hero.lead">Vsak izdelek ima svojo zgodbo – od surovin in izdelave do uporabe in konca življenjske dobe. Naše vsakodnevne odločitve lahko pomagajo, da vire uporabljamo premišljeno.</p>
+      <a class="button" href="#tema"><span data-i18n="hero.cta">Razišči cilj 12</span> <span aria-hidden="true">↓</span></a>
     </div>
     <div class="hero-art">
-      <img src="assets/images/saving-energy-at-home.png" alt="Sončni paneli na strehi kmetijskega poslopja">
-      <div class="hero-note"><strong>12</strong><span>Odgovorna poraba<br>in proizvodnja</span></div>
+      <img src="assets/images/sdg12-thrift-rack.jpg" alt="" data-i18n-alt="hero.alt">
+      <div class="hero-note"><strong>12</strong><span data-i18n="hero.note">Odgovorna poraba in proizvodnja</span></div>
     </div>
   </section>
 
   <section class="intro section" id="tema">
-    <p class="eyebrow">OD SUROVINE DO ODPADKA</p>
-    <h2>Zakaj potrebujemo<br>odgovorno porabo?</h2>
+    <span class="section-num" aria-hidden="true">01</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="intro.eyebrow">OD SUROVINE DO ODPADKA</p><h2><span data-i18n="intro.h2a">Zakaj potrebujemo</span><br><span data-i18n="intro.h2b">odgovorno porabo?</span></h2></div><p class="lead narrow" data-i18n="intro.lead">Hrana, oblačila, telefoni, pohištvo in energija potrebujejo naravne vire.</p></div>
     <div class="intro-grid">
-      <p class="lead">Hrana, oblačila, telefoni, pohištvo in energija potrebujejo naravne vire. Ko kupujemo več, kot potrebujemo, izdelke hitro zavržemo ali jih ne recikliramo pravilno, po nepotrebnem porabljamo materiale in energijo.</p>
-      <div class="fact-list">
-        <article><b>01</b><div><h3>Premišljena izbira</h3><p>Kupimo tisto, kar res potrebujemo, izberemo kakovost in preverimo možnost popravila.</p></div></article>
-        <article><b>02</b><div><h3>Daljša uporaba</h3><p>Izdelke vzdržujemo, ponovno uporabimo, izmenjamo ali podarimo.</p></div></article>
-        <article><b>03</b><div><h3>Manj odpadkov</h3><p>Ločujemo odpadke in preprečujemo nastajanje odpadkov že pri viru.</p></div></article>
-      </div>
+      <article><b>01</b><div><h3 data-i18n="intro.f1t">Premišljena izbira</h3><p data-i18n="intro.f1p">Kupimo tisto, kar res potrebujemo, izberemo kakovost in preverimo možnost popravila.</p></div></article>
+      <article><b>02</b><div><h3 data-i18n="intro.f2t">Daljša uporaba</h3><p data-i18n="intro.f2p">Izdelke vzdržujemo, ponovno uporabimo, izmenjamo ali podarimo.</p></div></article>
+      <article><b>03</b><div><h3 data-i18n="intro.f3t">Manj odpadkov</h3><p data-i18n="intro.f3p">Ločujemo odpadke in preprečujemo nastajanje odpadkov že pri viru.</p></div></article>
     </div>
   </section>
 
   <section class="gallery-section section" id="galerija">
-    <div class="section-head"><div><p class="eyebrow">FOTOGRAFSKI DNEVNIK</p><h2>Viri okoli nas</h2></div><p>Fotografije iz Slovenije in tujine povezujejo rabo energije, vode, prostora in materialov. Pri vsaki razmisli, kako je povezana z odgovorno porabo.</p></div>
-    <div class="filters" role="group" aria-label="Filtriraj fotografije">
-      <button class="filter active" data-filter="all">Vse fotografije</button><button class="filter" data-filter="viri">Naravni viri</button><button class="filter" data-filter="energija">Energija in promet</button><button class="filter" data-filter="odpadki">Odgovorne izbire</button>
+    <span class="section-num" aria-hidden="true">02</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="gal.eyebrow">FOTOGRAFSKI DNEVNIK</p><h2 data-i18n="gal.h2">Viri okoli nas</h2></div><p class="lead narrow" data-i18n="gal.intro">Fotografije iz Slovenije in tujine povezujejo rabo energije, vode, prostora in materialov.</p></div>
+    <div class="filters" role="group" data-i18n-aria="gal.filterGroup" aria-label="Filtriraj fotografije">
+      <button class="filter active" data-filter="all" data-i18n="gal.all">Vse fotografije</button><button class="filter" data-filter="viri" data-i18n="gal.viri">Naravni viri</button><button class="filter" data-filter="energija" data-i18n="gal.energija">Energija in promet</button><button class="filter" data-filter="odpadki" data-i18n="gal.odpadki">Odgovorne izbire</button>
     </div>
     <div class="photo-grid" id="photo-grid"></div>
   </section>
 
   <section class="cycle-section section" id="krožno">
-    <p class="eyebrow">KROŽNO GOSPODARSTVO</p><h2>Izdelek ni nujno<br>odpadek.</h2>
-    <p class="lead narrow">V linearnem modelu surovine vzamemo, izdelamo izdelek in ga zavržemo. Krožno gospodarstvo poskuša ohraniti izdelke in materiale v uporabi čim dlje.</p>
+    <span class="section-num" aria-hidden="true">03</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="cyc.eyebrow">KROŽNO GOSPODARSTVO</p><h2><span data-i18n="cyc.h2a">Izdelek ni nujno</span><br><span data-i18n="cyc.h2b">odpadek.</span></h2></div><p class="lead narrow" data-i18n="cyc.lead">V linearnem modelu surovine vzamemo, izdelamo izdelek in ga zavržemo.</p></div>
     <div class="cycle-grid">
-      <article><span>01</span><div class="cycle-icon">✦</div><h3>Premisli</h3><p>Ali izdelek res potrebujem? Si ga lahko izposodim ali uporabim obstoječega?</p></article>
-      <article><span>02</span><div class="cycle-icon">↻</div><h3>Ponovno uporabi</h3><p>Izberi izdelek za večkratno uporabo, izmenjaj, prodaj ali podari uporabno stvar.</p></article>
-      <article><span>03</span><div class="cycle-icon">⌁</div><h3>Popravi</h3><p>Pred zamenjavo preveri, ali je mogoče izdelek popraviti ali nadgraditi.</p></article>
-      <article><span>04</span><div class="cycle-icon">◎</div><h3>Recikliraj pravilno</h3><p>Loči materiale po lokalnih navodilih in nevarne odpadke oddaj na ustrezno mesto.</p></article>
+      <article><span>01</span><div class="cycle-icon">✦</div><h3 data-i18n="cyc.s1t">Premisli</h3><p data-i18n="cyc.s1p">Ali izdelek res potrebujem?</p></article>
+      <article><span>02</span><div class="cycle-icon">↻</div><h3 data-i18n="cyc.s2t">Ponovno uporabi</h3><p data-i18n="cyc.s2p">Izberi izdelek za večkratno uporabo.</p></article>
+      <article><span>03</span><div class="cycle-icon">⌁</div><h3 data-i18n="cyc.s3t">Popravi</h3><p data-i18n="cyc.s3p">Pred zamenjavo preveri možnost popravila.</p></article>
+      <article><span>04</span><div class="cycle-icon">◎</div><h3 data-i18n="cyc.s4t">Recikliraj pravilno</h3><p data-i18n="cyc.s4p">Loči materiale po lokalnih navodilih.</p></article>
     </div>
-    <div class="linear-vs"><div><small>LINEARNI MODEL</small><strong>Vzemi → izdelaj → zavrzi</strong></div><div><small>KROŽNI MODEL</small><strong>Načrtuj → uporabljaj → popravi → ponovno uporabi</strong></div></div>
+    <div class="linear-vs"><div><small data-i18n="cyc.linearLabel">LINEARNI MODEL</small><strong data-i18n="cyc.linearValue">Vzemi → izdelaj → zavrzi</strong></div><div><small data-i18n="cyc.circularLabel">KROŽNI MODEL</small><strong data-i18n="cyc.circularValue">Načrtuj → uporabljaj → popravi → ponovno uporabi</strong></div></div>
   </section>
 
-  <section class="quiz-section section" id="kviz">
-    <div class="quiz-intro"><p class="eyebrow">PREVERI ZNANJE</p><h2>Kako trajnostna<br>je tvoja izbira?</h2><p>Odgovori na pet vprašanj o vsakdanjih navadah. Na koncu dobiš rezultat in kratko razlago.</p></div>
-    <div class="quiz-card"><div class="quiz-top"><span id="question-count">VPRAŠANJE 1 / 5</span><span id="quiz-score">0 točk</span></div><h3 id="question">Nalaganje vprašanja …</h3><div id="answers" class="answers"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="next-question" class="button" disabled>Naprej</button><div id="quiz-result" hidden></div></div>
+  <section class="game-section section" id="igra">
+    <span class="section-num" aria-hidden="true">04</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="game.eyebrow">IGRA · RAZVRSTI PA PAMETNO</p><h2 data-i18n="game.h2">Razvrsti pametno</h2></div><p class="lead narrow" data-i18n="game.lead">Dvanajst predmetov, štiri korake krožnega gospodarstva.</p></div>
+    <div id="game-root" class="game-root"></div>
   </section>
 
   <section class="action-section section" id="akcija">
-    <p class="eyebrow">MAJHNI KORAKI, VELIK UČINEK</p><h2>Izberi svoj izziv<br>za ta teden.</h2>
-    <p class="lead narrow">Označi dejanja, ki jih želiš preizkusiti. Seznam ostane v tem brskalniku, da lahko spremljaš svoj napredek.</p>
+    <span class="section-num" aria-hidden="true">05</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="act.eyebrow">MAJHNI KORAKI, VELIK UČINEK</p><h2><span data-i18n="act.h2a">Izberi svoj izziv</span><br><span data-i18n="act.h2b">za ta teden.</span></h2></div><p class="lead narrow" data-i18n="act.lead">Označi dejanja, ki jih želiš preizkusiti.</p></div>
     <div class="pledge-list">
-      <label><input type="checkbox"> Pred nakupom preverim, ali stvar res potrebujem.</label>
-      <label><input type="checkbox"> Uporabim steklenico, lonček ali vrečko za večkratno uporabo.</label>
-      <label><input type="checkbox"> Popravim, izmenjam ali podarim uporaben predmet.</label>
-      <label><input type="checkbox"> Načrtujem obroke in shranim ostanke hrane.</label>
-      <label><input type="checkbox"> Odpadke ločujem po pravilih svojega kraja.</label>
+      <label><input type="checkbox" data-pledge="0"> <span data-i18n="act.pledges.0"></span></label>
+      <label><input type="checkbox" data-pledge="1"> <span data-i18n="act.pledges.1"></span></label>
+      <label><input type="checkbox" data-pledge="2"> <span data-i18n="act.pledges.2"></span></label>
+      <label><input type="checkbox" data-pledge="3"> <span data-i18n="act.pledges.3"></span></label>
+      <label><input type="checkbox" data-pledge="4"> <span data-i18n="act.pledges.4"></span></label>
     </div>
-    <p class="progress-label"><span id="progress-text">0 od 5 izzivov opravljenih</span><span id="progress-percent">0%</span></p><div class="progress"><span id="progress-bar"></span></div>
+    <p class="progress-label"><span id="progress-text">0%</span><span id="progress-percent">0%</span></p><div class="progress"><span id="progress-bar"></span></div>
   </section>
 
   <section class="team-section section" id="ekipa">
-    <p class="eyebrow">COIL · ERŠ NOVA GORICA</p><h2>O projektu</h2>
-    <p class="lead narrow">Ta projekt predstavlja 12. cilj trajnostnega razvoja – odgovorno porabo in proizvodnjo. S fotografijami, razlagami in interaktivnimi dejavnostmi raziskujemo, kako lahko učinkoviteje uporabljamo naravne vire, zmanjšamo količino odpadkov in podaljšamo življenjsko dobo izdelkov.</p>
-    <div class="team-grid"><article><span>AVTOR</span><h3>Miha Kenda</h3><p>Raziskovanje, fotografije in razvoj spletne predstavitve.</p></article></div>
+    <span class="section-num" aria-hidden="true">06</span>
+    <div class="section-head"><div><p class="eyebrow" data-i18n="team.eyebrow">COIL · ERŠ NOVA GORICA</p><h2 data-i18n="team.h2">O projektu</h2></div><p class="lead narrow" data-i18n="team.lead">Ta projekt predstavlja 12. cilj trajnostnega razvoja.</p></div>
+    <div class="team-grid"><article><span data-i18n="team.role">AVTOR</span><h3 data-i18n="team.name">Miha Kenda</h3><p data-i18n="team.desc">Raziskovanje, fotografije in razvoj spletne predstavitve.</p></article></div>
   </section>
 </main>
-<footer><span>COIL · SDG 12</span><span>Odgovorna poraba in proizvodnja</span><a href="https://sdgs.un.org/goals/goal12" target="_blank" rel="noopener">Uradni cilj ZN 12 ↗</a></footer>
+
+<div id="lightbox" class="lightbox" hidden>
+  <div class="lightbox-backdrop"></div>
+  <figure class="lightbox-panel" role="dialog" aria-modal="true" data-i18n-aria="lb.dialog" aria-label="Povečana fotografija">
+    <button type="button" class="lightbox-close" data-i18n-aria="lb.close" aria-label="Zapri">✕</button>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-prev" data-i18n-aria="lb.prev" aria-label="Prejšnja fotografija">‹</button>
+      <img class="lightbox-image" src="" alt="">
+      <button type="button" class="lightbox-next" data-i18n-aria="lb.next" aria-label="Naslednja fotografija">›</button>
+    </div>
+    <figcaption class="lightbox-copy">
+      <span class="lightbox-place"></span>
+      <h3 class="lightbox-title"></h3>
+      <p class="lightbox-text"></p>
+      <p class="lightbox-meta"><span class="lightbox-counter"></span><span class="lightbox-author"></span></p>
+    </figcaption>
+  </figure>
+</div>
+
+<footer><span>COIL · SDG 12</span><span data-i18n="footer.tag">Odgovorna poraba in proizvodnja</span><a href="https://sdgs.un.org/goals/goal12" target="_blank" rel="noopener" data-i18n="footer.link">Uradni cilj ZN 12 ↗</a></footer>
 </body></html>
